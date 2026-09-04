@@ -1,23 +1,21 @@
 # JaizMod Wiki
 
-This is the player guide for the Minecraft 26.2 port of **JaizMod** and **Jaiz Mobs**. It is meant to answer the ordinary questions: what a creature does, where to look for it, what an unfamiliar drop is for, and which wood set has the block you need.
+> **Language:** English (primary) · [[Português do Brasil|PT-BR-Inicio]]
 
-The mod is fairly big now. There are 32 creatures across the Overworld, Nether and End, plus two new biomes, structures, plants, tea, weapons, decorative blocks and three complete wood families. I have split the guide into a few pages so it is easier to browse.
+Welcome to the player wiki for **JaizMod 2.3.9+26.2**, the continued Fabric port that brings JaizMod and Jaiz Mobs together for Minecraft Java 26.2.
+
+Version 2.3.9 completes the current Overworld tree update. Seven tree species now appear across selected biomes, guarana grows as a harvestable bush, and its fruit can be turned into guarana soda. The release also includes matching wood sets, boats, chest boats and a dedicated advancement for making the drink.
 
 ## Start here
 
-- [Mobs](Mobs.md) — every creature, its home, behaviour, useful drops and commands
-- [Items](Items.md) — food, equipment, tools, curiosities, captured creatures and mob drops
-- [Blocks and Plants](Blocks-and-Plants.md) — building blocks, crops, flowers and unusual placeable objects
-- [Wood Sets](Wood-Sets.md) — Mahogany, Desert Oak and Rotten wood
-- [World and Structures](World-and-Structures.md) — biomes, generated features and places worth finding
-- [Commands](Commands.md) — quick `/summon` and `/give` reference
-- [About the Port](About-the-Port.md) — where this version came from and who should be credited
+- [[Installation]] — required versions and safe use with existing worlds
+- [[New Trees and Guarana|New-Trees-and-Guarana]] — biomes, rarity and survival acquisition
+- [[Guarana Soda]] — the complete farm-to-bottle process
+- [[Roadmap]] — the planned expansion of The End
+- [[Credits and Support]] — original projects, continued repository and issue tracker
 
-## A couple of useful details
+## Existing worlds
 
-The original mods used two namespaces, and this combined version keeps both of them. Items and creatures from the larger JaizMod side normally begin with `jaizmod:`, while the earlier mob collection uses `jaizmobs:`.
+You do not need to recreate a world for 2.3.9. Terrain that has already been generated is left alone. Travel into previously unexplored chunks to find the new trees and guarana naturally, then bring saplings or seeds home.
 
-When a player joins a world with the mod for the first time, they receive a small welcome guide. It is only handed out once for that player in that world. If it is lost, this wiki has the same starting information and quite a bit more.
-
-This guide describes the port as it behaves in `2.1.3+26.2`. It stays on the player side of things; build setup and programming notes belong in the source repository, not here.
+A backup is still recommended before any mod update, especially when world generation is involved.
